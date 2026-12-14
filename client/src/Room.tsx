@@ -257,7 +257,7 @@ export default function Room() {
   const visibleDirectory = publicRooms.filter((room) => !rooms.some((saved) => saved.id === room.id) && `${room.name} ${room.id}`.toLocaleLowerCase('pt-BR').includes(directorySearch.trim().toLocaleLowerCase('pt-BR')));
 
   return <div className="app-shell">
-    <aside className="rail"><div className="logo">c<span>.</span></div><div className="rail-separator"/><button className="rail-room active" title="Conecta"><Headphones size={21}/></button><button className="rail-add" onClick={openCreate} title="Criar uma sala"><Plus size={22}/></button><div className="rail-bottom"><span className="status-dot"/></div></aside>
+    <aside className="rail"><div className="logo">c</div><div className="rail-separator"/><button className="rail-room active" title="Conecta"><Headphones size={21}/></button><button className="rail-add" onClick={openCreate} title="Criar uma sala"><Plus size={22}/></button><div className="rail-bottom"><span className="status-dot"/></div></aside>
 
     <aside className="channels">
       <div className="workspace-title">Conecta <span>⌄</span></div>
